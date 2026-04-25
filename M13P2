@@ -1,0 +1,14 @@
+last_names = ["Garcia", "Lopez", "Martinez", "Hernandez", "Gonzalez", "Perez", "Sanchez", "Ramirez", "Torres", "Flores"]
+
+scores = [85, 90, 78, 92, 88, 76, 95, 89, 84, 91]
+
+def display_names_scores(names, scores):
+    for i in range(len(names)):
+        print(names[i], scores[i])
+
+def display_reverse(names, scores):
+    for i in range(len(names) - 1, -1, -1):
+        print(names[i], scores[i])
+
+display_names_scores(last_names, scores)
+display_reverse(last_names, scores)

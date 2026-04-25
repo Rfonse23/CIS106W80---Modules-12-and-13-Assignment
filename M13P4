@@ -1,0 +1,18 @@
+students = {
+    "Garcia": 85,
+    "Lopez": 90,
+    "Martinez": 78,
+    "Hernandez": 92,
+    "Gonzalez": 88
+}
+
+total = 0
+
+print(f"{'Name':<12}{'Grade'}")
+
+for name in students:
+    print(f"{name:<12}{students[name]}")
+    total += students[name]
+
+print("\nClass Average:", total / len(students))
+

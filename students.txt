@@ -1,0 +1,10 @@
+Garcia 85
+Lopez 90
+Martinez 78
+Hernandez 92
+Gonzalez 88
+Perez 76
+Sanchez 95
+Ramirez 89
+Torres 84
+Flores 91

@@ -1,0 +1,49 @@
+students = {
+    "Garcia": [85, 87, 90],
+    "Lopez": [90, 92, 88],
+    "Martinez": [78, 80, 82],
+    "Hernandez": [92, 91, 94],
+    "Gonzalez": [88, 85, 89]
+}
+
+
+def calculate_averages(data):
+    avg_list = []
+
+    for name in data:
+        grades = data[name]
+
+        total = 0
+        for grade in grades:
+            total += grade
+
+        avg = total / len(grades)
+        avg_list.append([name, avg])
+
+    return avg_list
+
+
+def display(data):
+    print(f"{'Name':<12}{'Average'}")
+
+    averages = calculate_averages(data)
+
+    for item in averages:
+        print(f"{item[0]:<12}{round(item[1], 2)}")
+
+    test1 = test2 = test3 = 0
+
+    for name in data:
+        test1 += data[name][0]
+        test2 += data[name][1]
+        test3 += data[name][2]
+
+    count = len(data)
+
+    print("\nClass Averages:")
+    print("Test 1:", test1 / count)
+    print("Test 2:", test2 / count)
+    print("Test 3:", test3 / count)
+
+
+display(students)

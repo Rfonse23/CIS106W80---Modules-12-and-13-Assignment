@@ -1,0 +1,24 @@
+def load_players(filename):
+    players = {}
+
+    file = open(filename, "r")
+
+    for line in file:
+        parts = line.strip().split()
+        name = parts[0]
+        avg = float(parts[1])
+        players[name] = avg
+
+    file.close()
+    return players
+
+
+def display(players):
+    print(f"{'Player':<12}{'Average'}")
+
+    for name in players:
+        print(f"{name:<12}{players[name]}")
+
+
+data = load_players("players.txt")
+display(data)

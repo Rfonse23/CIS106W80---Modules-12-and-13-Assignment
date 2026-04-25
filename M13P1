@@ -1,0 +1,14 @@
+last_names = ["Garcia", "Lopez", "Martinez", "Hernandez", "Gonzales", "Perez", "Sanchez", "Ramirez", "Torres", "Flores"]
+
+
+def display_names(names):
+    for i in range(len(names)):
+        print(names[i])
+
+def display_reverse(names):
+    for i in range(len(names) - 1, -1, -1):
+        print(names[i])
+
+
+display_names(last_names)
+display_reverse(last_names)
